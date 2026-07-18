@@ -1,0 +1,8 @@
+.env
+.env.*
+*.log
+*.key
+*.pem
+kubeconfig
+.vscode/
+.idea/
