@@ -6,3 +6,8 @@
 kubeconfig
 .vscode/
 .idea/
+
+# Core dumps
+core
+core.*
+*.core
